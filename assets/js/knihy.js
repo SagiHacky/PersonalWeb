@@ -774,7 +774,7 @@ const books = Object.entries(collectionInfo).flatMap(([collection, info]) => {
   });
 });
 
-let currentCollection = "general";
+let currentCollection = "expert";
 let currentGenre = "all";
 
 function renderBookGenres() {
