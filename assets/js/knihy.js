@@ -162,7 +162,9 @@ const expertBookRecords = [
   ["Tomáš Garrigue Masaryk", "Ideály humanitní"],
   ["Tomáš Garrigue Masaryk", "Česká otázka"],
   ["Friedrich Nietzsche", "Tak pravil Zarathustra"],
-  ["Graham Macbeth", "Velký obrazový atlas automobilů"]
+  ["Israel Kirzner", "Jak fungují trhy"],
+  ["Dominick T. Armentano", "Proč odstranit protimonopolní zákonodárství"],
+  ["N. Stephan Kinsella", "Obžaloba duševního vlastnictví"]
 ];
 
 const bookGenreGroups = {
@@ -182,7 +184,8 @@ const bookGenreGroups = {
     "Ekonomie a politická teorie": [
       "Carl Menger", "Adam Smith", "Ludwig von Mises", "Friedrich August von Hayek",
       "Milton Friedman", "Milton a Rose Friedmanovi", "Murray N. Rothbard",
-      "Frederic Bastiat", "David Boaz", "Henry Hazlitt", "Dominik Stroukal", "Bruno Leoni"
+      "Frederic Bastiat", "David Boaz", "Henry Hazlitt", "Dominik Stroukal", "Bruno Leoni",
+      "Israel Kirzner", "Dominick T. Armentano", "N. Stephan Kinsella"
     ],
     "Filosofie": [
       "Petr Dvořák, David Peroutka, Ondřej Tomala", "Jean-Luc Nancy", "Filip Tvrdý",
@@ -199,7 +202,7 @@ const bookGenreGroups = {
       "Timofej Kožuchov", "Filip Titlbach", "Pavel Tigrid",
       "Ján Praško, Pavel Doubek, Erik Herman, Jiří Hovorka"
     ],
-    "Věda a příručky": ["Simon Singh", "Graham Macbeth"]
+    "Věda a příručky": ["Simon Singh"]
   }
 };
 
@@ -251,8 +254,7 @@ const bookGenreOverrides = {
   "expert:Encyklopedie Bible": "Náboženství a spiritualita",
   "expert:60 let filosofického časopisu": "Filosofie",
   "expert:Umění debatovat": "Společnost a psychologie",
-  "expert:Kniha kódů a šifer": "Věda a příručky",
-  "expert:Velký obrazový atlas automobilů": "Věda a příručky"
+  "expert:Kniha kódů a šifer": "Věda a příručky"
 };
 
 function getBookGenre(collection, author, title) {
@@ -634,6 +636,15 @@ const bookContent = {
   "expert-ekonomie-v-jedne-lekci": {
     cover: "../assets/images/book-covers/EkonomieVJednéLekci.jpeg"
   },
+  "expert-jak-funguji-trhy": {
+    cover: "../assets/images/book-covers/jakfungujitrhy.jpg"
+  },
+  "expert-proc-odstranit-protimonopolni-zakonodarstvi": {
+    cover: "../assets/images/book-covers/monopol.jpg"
+  },
+  "expert-obzaloba-dusevniho-vlastnictvi": {
+    cover: "../assets/images/book-covers/obžalobaduševníhovlastnictví.jpg"
+  },
   "expert-etika-svobody": {
     cover: "../assets/images/book-covers/EtikaSvobody.jpeg"
   },
@@ -687,9 +698,6 @@ const bookContent = {
   },
   "expert-amerika-pred-kolumbem": {
     cover: "../assets/images/book-covers/AmerikaPředKolumbem.jpeg"
-  },
-  "expert-velky-obrazovy-atlas-automobilu": {
-    cover: "../assets/images/book-covers/Auta.jpeg"
   },
   "expert-bipolarni-porucha-a-jeji-lecba": {
     cover: "../assets/images/book-covers/BipolárníPorucha.jpeg"
